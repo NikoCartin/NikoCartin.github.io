@@ -76,6 +76,14 @@ The WordPress section includes a collection-filtering contribution led by **Níc
 - On mobile, a Mobile/Desktop switch presents one preview at a time, defaulting to Mobile for a balanced layout. Wider screens show both captures together.
 - Production code, import files, and operating records remain in the private maintenance repository. No conversion uplift is claimed.
 
+### Royal Plus responsive homepage hero
+
+An additional NossoCR case feature documents the Royal Plus homepage hero, designed and implemented by **Nicolás Cartín Reyes, Lead Developer and Visual Designer**, in the existing Elementor HTML widget. It uses scoped HTML, CSS, and viewport JavaScript, with a responsive edge-to-edge split layout on desktop and landscape, and stacked, image-centered copy on mobile. Its independent device selector appears within `#woocommerce` at `#nosso-royal-plus-hero`.
+
+- [Public hero case study](https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/royal-plus-responsive-hero.md) · [Live NossoCR site](https://nossocr.com/)
+- Desktop snapshot: `client/public/assets/nosso-royal-plus-desktop.webp` (1311 × 603); mobile snapshot: `client/public/assets/nosso-royal-plus-mobile.webp` (390 × 844).
+- Approved December 2, 2026. The campaign imagery is a published December 2026 project snapshot, not an evergreen active offer. No WordPress, catalog, pricing, stock, or WhatsApp changes are included; no CRO or revenue uplift is claimed.
+
 Developed and maintained by **Nicolás Cartín Reyes, Lead Developer**.
 
 ## Regional financing portfolio release

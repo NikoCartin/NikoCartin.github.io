@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import {
   ArrowDown,
   ArrowRight,
@@ -412,6 +412,17 @@ function SectionHeading({ eyebrow, title, text }: { eyebrow: string; title: stri
 export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [filterPreviewMode, setFilterPreviewMode] = useState<"mobile" | "desktop">("mobile");
+  const [heroPreviewMode, setHeroPreviewMode] = useState<"mobile" | "desktop">("desktop");
+  useEffect(() => {
+    if (window.location.hash !== "#nosso-royal-plus-hero") return;
+    let cancelled = false;
+    void document.fonts.ready.then(() => {
+      if (!cancelled) {
+        document.getElementById("nosso-royal-plus-hero")?.scrollIntoView({ behavior: "instant", block: "start" });
+      }
+    });
+    return () => { cancelled = true; };
+  }, []);
   const [geoPreviewMode, setGeoPreviewMode] = useState<"mobile" | "desktop">("mobile");
   const [financingRegion, setFinancingRegion] = useState<"us" | "ca" | "uk">("us");
   const financingLightbox = useRef<HTMLDialogElement>(null);
@@ -1245,8 +1256,8 @@ export default function Home() {
           <div className="woocommerce-heading-row">
             <SectionHeading
               eyebrow="NossoCR · WordPress &amp; WooCommerce"
-              title="WordPress engineering behind the storefront."
-              text="As Lead Developer, I built and manage the NossoCR storefront for a Costa Rican multi-brand fashion retailer. The work connects Elementor, custom PHP and CSS, WooCommerce product discovery, content, and customer acquisition paths."
+              title="WordPress development meets campaign design."
+              text="As Lead Developer, I design, build, and manage the NossoCR storefront for a Costa Rican multi-brand fashion retailer. The work connects Elementor, custom PHP and CSS, WooCommerce product discovery, campaign design, and customer acquisition paths."
             />
             <a className="text-link" href="https://nossocr.com/" target="_blank" rel="noreferrer">Visit NossoCR <ArrowUpRight size={16} /></a>
           </div>
@@ -1264,6 +1275,52 @@ export default function Home() {
               <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress" target="_blank" rel="noreferrer">View public case study <ArrowUpRight size={15} /></a>
             </div>
           </div>
+          <article className="woocommerce-filter-case nosso-hero-case" id="nosso-royal-plus-hero" aria-labelledby="nosso-hero-title">
+            <div className="woocommerce-filter-intro">
+              <div className="woocommerce-filter-gallery" role="group" aria-label="Desktop and mobile Royal Plus campaign screenshots" data-active-preview={heroPreviewMode}>
+                <div className="woocommerce-filter-preview-controls" role="group" aria-label="Choose a Royal Plus hero preview">
+                  <button type="button" aria-pressed={heroPreviewMode === "mobile"} onClick={() => setHeroPreviewMode("mobile")}>Mobile view</button>
+                  <button type="button" aria-pressed={heroPreviewMode === "desktop"} onClick={() => setHeroPreviewMode("desktop")}>Desktop view</button>
+                </div>
+                <figure className="woocommerce-filter-proof woocommerce-filter-proof--desktop">
+                  <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the desktop Royal Plus hero preview">
+                    <img src="./assets/nosso-royal-plus-desktop.webp" width="1311" height="603" alt="Royal Plus desktop campaign hero with cream and coral typography on chocolate brown, a direct product CTA on the left, and edge-to-edge product photography on the right." loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>Desktop: split composition with a product-focused CTA. Published December 2026.</figcaption>
+                </figure>
+                <figure className="woocommerce-filter-proof woocommerce-filter-proof--mobile">
+                  <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the mobile Royal Plus hero preview">
+                    <img src="./assets/nosso-royal-plus-mobile.webp" width="390" height="844" alt="Royal Plus mobile campaign hero with both shoes fully visible above centered promotional copy and the Comprar Royal Plus button, all within the first screen." loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>Mobile: photography, centered copy, and CTA in one view. Published December 2026.</figcaption>
+                </figure>
+              </div>
+              <div className="woocommerce-catalog-copy">
+                <span className="project-eyebrow">Latest Nosso work · Lead Developer · Visual design</span>
+                <h3 id="nosso-hero-title">Royal Plus, from campaign design to responsive code.</h3>
+                <p>I designed and developed the Royal Plus homepage hero, bringing campaign art direction and front-end implementation into one focused, product-led experience. The layout adapts from a horizontal desktop composition to photography above centered copy on mobile.</p>
+                <div className="tag-list"><Tag>Elementor</Tag><Tag>HTML / CSS</Tag><Tag>Art direction</Tag><Tag>Responsive UX</Tag><Tag>Browser QA</Tag></div>
+                <div className="woocommerce-filter-links">
+                  <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/royal-plus-responsive-hero.md" target="_blank" rel="noreferrer">Read the design &amp; development case <ArrowUpRight size={15} /></a>
+                  <a className="text-link" href="https://nossocr.com/" target="_blank" rel="noreferrer">Explore the live storefront <ArrowUpRight size={15} /></a>
+                </div>
+              </div>
+            </div>
+            <dl className="woocommerce-catalog-workstreams woocommerce-filter-facts">
+              <div className="woocommerce-catalog-workstream">
+                <dt>Design direction</dt>
+                <dd>Edge-to-edge original photography, Poppins typography, and a chocolate, cream, and coral palette. Clear promotional hierarchy without decorative frames, with refined mobile framing that keeps both shoes complete.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Front-end development</dt>
+                <dd>Scoped HTML and CSS inside the existing Elementor hero, with viewport-aware sizing, orientation-specific layouts, an SVG arrow, and a direct Royal Plus product CTA. No storefront rebuild.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Responsive verification</dt>
+                <dd>The final mobile-framing release passed WebKit checks at 11 viewport sizes across phone, tablet, and desktop: image loaded, no photo-copy overlap, and CTA visible within the first screen. Browser-based QA, not a conversion-lift claim.</dd>
+              </div>
+            </dl>
+          </article>
           <article className="woocommerce-filter-case" id="nosso-collection-filters" aria-labelledby="woocommerce-filter-title">
             <div className="woocommerce-filter-intro">
               <div className="woocommerce-filter-gallery" role="group" aria-label="Desktop and mobile collection filter screenshots" data-active-preview={filterPreviewMode}>
