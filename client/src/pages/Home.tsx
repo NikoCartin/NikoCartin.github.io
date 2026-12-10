@@ -413,12 +413,16 @@ export default function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [filterPreviewMode, setFilterPreviewMode] = useState<"mobile" | "desktop">("mobile");
   const [heroPreviewMode, setHeroPreviewMode] = useState<"mobile" | "desktop">("desktop");
+  const [melissaPreviewMode, setMelissaPreviewMode] = useState<"mobile" | "desktop" | "tablet">(() =>
+    typeof window !== "undefined" && window.matchMedia("(max-width: 800px)").matches ? "mobile" : "desktop"
+  );
   useEffect(() => {
-    if (window.location.hash !== "#nosso-royal-plus-hero") return;
+    const targetId = window.location.hash.slice(1);
+    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage"].includes(targetId)) return;
     let cancelled = false;
     void document.fonts.ready.then(() => {
       if (!cancelled) {
-        document.getElementById("nosso-royal-plus-hero")?.scrollIntoView({ behavior: "instant", block: "start" });
+        document.getElementById(targetId)?.scrollIntoView({ behavior: "instant", block: "start" });
       }
     });
     return () => { cancelled = true; };
@@ -1275,6 +1279,72 @@ export default function Home() {
               <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress" target="_blank" rel="noreferrer">View public case study <ArrowUpRight size={15} /></a>
             </div>
           </div>
+          <article className="woocommerce-filter-case nosso-melissa-case" id="nosso-melissa-homepage" aria-labelledby="nosso-melissa-title">
+            <div className="woocommerce-filter-intro">
+              <div className="woocommerce-filter-gallery" role="group" aria-label="Melissa collection homepage screenshots" data-active-preview={melissaPreviewMode}>
+                <div className="woocommerce-filter-preview-controls" role="group" aria-label="Choose a Melissa homepage preview">
+                  <button type="button" aria-pressed={melissaPreviewMode === "mobile"} onClick={() => setMelissaPreviewMode("mobile")}>Mobile view</button>
+                  <button type="button" aria-pressed={melissaPreviewMode === "desktop"} onClick={() => setMelissaPreviewMode("desktop")}>Desktop view</button>
+                  <button type="button" aria-pressed={melissaPreviewMode === "tablet"} onClick={() => setMelissaPreviewMode("tablet")}>Tablet view</button>
+                </div>
+                <figure className="woocommerce-filter-proof woocommerce-filter-proof--desktop">
+                  <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the desktop Melissa collection preview">
+                    <img src="./assets/nosso-melissa-collection-desktop.webp" width="1440" height="900" alt="Nosso homepage with a pale pink Melissa collection hero, plum and fuchsia Poppins typography, three staggered pastel product circles, and a collection CTA." loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>Desktop: collection-led storytelling with a direct shopping path. December 2026.</figcaption>
+                </figure>
+                <figure className="woocommerce-filter-proof woocommerce-filter-proof--mobile">
+                  <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the mobile Melissa collection preview">
+                    <img src="./assets/nosso-melissa-collection-mobile.webp" width="390" height="844" alt="Mobile Melissa hero with the collection headline, three pastel product circles and a prominent Ver la colección button arranged below the Nosso navigation." loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>Mobile: readable copy, product imagery and a clear collection CTA.</figcaption>
+                </figure>
+                <figure className="woocommerce-filter-proof woocommerce-filter-proof--tablet">
+                  <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the tablet Melissa collection preview">
+                    <img src="./assets/nosso-melissa-collection-tablet.webp" width="768" height="1024" alt="Portrait tablet version of the Melissa collection hero with responsive typography, three circular product images and the collection button." loading="lazy" decoding="async" />
+                  </a>
+                  <figcaption>Tablet: adjusted spacing and stagger without squeezing the products.</figcaption>
+                </figure>
+              </div>
+              <div className="woocommerce-catalog-copy">
+                <span className="project-eyebrow">Latest Nosso work · Lead Developer · Visual design</span>
+                <h3 id="nosso-melissa-title">A collection-first homepage, from design to responsive code.</h3>
+                <p>I brought the Melissa collection concept into production with a responsive Elementor hero. Pastel product circles, Poppins typography and a direct collection CTA introduce the range, while Royal Plus has its own promotional section below the newest products.</p>
+                <div className="tag-list"><Tag>Elementor</Tag><Tag>HTML / CSS</Tag><Tag>CSS Grid</Tag><Tag>Visual design</Tag><Tag>Responsive QA</Tag></div>
+                <div className="woocommerce-filter-links">
+                  <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/melissa-collection-homepage.md" target="_blank" rel="noreferrer">Read the design &amp; development case <ArrowUpRight size={15} /></a>
+                  <a className="text-link" href="https://nossocr.com/" target="_blank" rel="noreferrer">Explore the live storefront <ArrowUpRight size={15} /></a>
+                </div>
+              </div>
+            </div>
+            <dl className="woocommerce-catalog-workstreams woocommerce-filter-facts">
+              <div className="woocommerce-catalog-workstream">
+                <dt>Visual hierarchy</dt>
+                <dd>A pink canvas, plum and fuchsia type, and staggered lilac, mint and pink circles give the collection a distinct identity. The layout preserves the original product photography and adapts the supplied desktop and mobile concepts.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Front-end implementation</dt>
+                <dd>Scoped HTML and CSS Grid inside the existing Elementor page, with portrait-tablet and compact-landscape adjustments. Semantic headings, useful image descriptions and a real collection link, without a JavaScript-dependent hero or a storefront rebuild.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Release verification</dt>
+                <dd>The collection hero passed checks at 10 viewport sizes in both Chromium and WebKit. The lower promotion passed nine sizes per engine. Mobile CTA navigation was tested for both, with visual review on phone, tablet and desktop.</dd>
+              </div>
+            </dl>
+            <div className="nosso-secondary-showcase">
+              <div>
+                <span className="project-eyebrow">Homepage merchandising</span>
+                <h4>A separate space for product promotions.</h4>
+                <p>Royal Plus sits after the newest-product grid, with its own image and product CTA. The collection stays the lead story. Campaign snapshot, December 2026.</p>
+              </div>
+              <figure>
+                <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the Royal Plus promotional section preview">
+                  <img src="./assets/nosso-royal-plus-section.webp" width="1440" height="481" alt="Separate Royal Plus promotional section with chocolate and cream typography, a product CTA on the left and original shoe photography on the right." loading="lazy" decoding="async" />
+                </a>
+                <figcaption>Secondary homepage promotion, not the collection hero.</figcaption>
+              </figure>
+            </div>
+          </article>
           <article className="woocommerce-filter-case nosso-hero-case" id="nosso-royal-plus-hero" aria-labelledby="nosso-hero-title">
             <div className="woocommerce-filter-intro">
               <div className="woocommerce-filter-gallery" role="group" aria-label="Desktop and mobile Royal Plus campaign screenshots" data-active-preview={heroPreviewMode}>
@@ -1296,7 +1366,7 @@ export default function Home() {
                 </figure>
               </div>
               <div className="woocommerce-catalog-copy">
-                <span className="project-eyebrow">Latest Nosso work · Lead Developer · Visual design</span>
+                <span className="project-eyebrow">Earlier campaign hero · December 2026 snapshot</span>
                 <h3 id="nosso-hero-title">Royal Plus, from campaign design to responsive code.</h3>
                 <p>I designed and developed the Royal Plus homepage hero, bringing campaign art direction and front-end implementation into one focused, product-led experience. The layout adapts from a horizontal desktop composition to photography above centered copy on mobile.</p>
                 <div className="tag-list"><Tag>Elementor</Tag><Tag>HTML / CSS</Tag><Tag>Art direction</Tag><Tag>Responsive UX</Tag><Tag>Browser QA</Tag></div>

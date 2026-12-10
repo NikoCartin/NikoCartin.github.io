@@ -214,3 +214,25 @@
 }
 .sample-report-case .woocommerce-filter-links { align-items: center; gap: 12px 22px; margin-top: 18px; }
 .sample-report-download { min-height: 44px; }
+
+/* Melissa collection homepage: independent device previews. */
+.nosso-melissa-case .woocommerce-filter-preview-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.nosso-melissa-case .woocommerce-filter-preview-controls button { min-height: 44px; }
+.nosso-melissa-case .woocommerce-filter-proof { display: none; grid-area: preview; }
+.nosso-melissa-case .woocommerce-filter-gallery[data-active-preview="desktop"] .woocommerce-filter-proof--desktop,
+.nosso-melissa-case .woocommerce-filter-gallery[data-active-preview="mobile"] .woocommerce-filter-proof--mobile,
+.nosso-melissa-case .woocommerce-filter-gallery[data-active-preview="tablet"] .woocommerce-filter-proof--tablet { display: block; }
+.nosso-melissa-case .woocommerce-filter-proof--tablet .image-link { max-width: 340px; margin-inline: auto; }
+.nosso-melissa-case .woocommerce-filter-proof--tablet figcaption { text-align: center; }
+.nosso-secondary-showcase { display: grid; grid-template-columns: minmax(0, .75fr) minmax(0, 1.4fr); gap: 26px; align-items: center; margin-top: 26px; padding-top: 26px; border-top: 1px solid var(--case-line); }
+.nosso-secondary-showcase > * { min-width: 0; }
+.nosso-secondary-showcase .project-eyebrow { color: var(--case-accent); font-size: var(--case-text-xs); }
+.nosso-secondary-showcase h4 { margin: 9px 0; color: var(--ink); font-size: 1.15rem; line-height: 1.25; }
+.nosso-secondary-showcase p { margin: 0; color: var(--case-muted); font-size: .8rem; line-height: 1.6; }
+.nosso-secondary-showcase figure { margin: 0; }
+.nosso-secondary-showcase .image-link { display: block; overflow: hidden; border: 1px solid var(--case-line); border-radius: 10px; }
+.nosso-secondary-showcase img { display: block; width: 100%; height: auto; }
+.nosso-secondary-showcase figcaption { margin-top: 9px; color: var(--case-muted); font-family: var(--font-mono); font-size: .62rem; line-height: 1.5; }
+@media (max-width: 800px) {
+  .nosso-secondary-showcase { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+}
