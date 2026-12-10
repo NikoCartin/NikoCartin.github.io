@@ -413,6 +413,10 @@ img { display: block; max-width: 100%; }
 .footer-bottom a { display: inline-flex; gap: 6px; align-items: center; transition: color 160ms var(--ease-out); }
 .footer-bottom a:hover { color: white; }
 
+@media (min-width: 1121px) and (max-width: 1280px) {
+  .site-nav { gap: 18px; }
+}
+
 @media (max-width: 1120px) {
   .site-header { height: 67px; padding: 0 22px; }
   .brand { gap: 8px; font-size: .76rem; }

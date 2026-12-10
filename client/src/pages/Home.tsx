@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useState, type MouseEvent } from "react";
 import {
   ArrowDown,
   ArrowRight,
@@ -452,6 +452,29 @@ export default function Home() {
   const financingPreview = financingPreviews[financingRegion];
 
   const closeMenu = () => setMenuOpen(false);
+  const openWordPress = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    closeMenu();
+    const target = document.getElementById("woocommerce");
+    if (!target) return;
+    if (window.location.hash !== "#woocommerce") window.history.pushState(null, "", "#woocommerce");
+    // Keep this destination aligned while nearby lazy images settle.
+    const align = () => target.scrollIntoView({ behavior: "instant", block: "start" });
+    const observer = new ResizeObserver(align);
+    const stop = () => {
+      observer.disconnect();
+      window.removeEventListener("wheel", stop);
+      window.removeEventListener("touchstart", stop);
+      window.removeEventListener("keydown", stop);
+    };
+    observer.observe(document.querySelector("main") ?? document.body);
+    window.addEventListener("wheel", stop, { passive: true });
+    window.addEventListener("touchstart", stop, { passive: true });
+    window.addEventListener("keydown", stop);
+    window.setTimeout(stop, 1500);
+    requestAnimationFrame(align);
+  };
 
   return (
     <main>
@@ -476,6 +499,7 @@ export default function Home() {
           <a href="#case-studies" onClick={closeMenu}>CRO</a>
           <a href="#payments" onClick={closeMenu}>Payments</a>
           <a href="#shopify-work" onClick={closeMenu}>Shopify</a>
+          <a href="#woocommerce" onClick={openWordPress}>WordPress</a>
           <a href="#email" onClick={closeMenu}>Email</a>
           <a href="#archive" onClick={closeMenu}>Earlier work</a>
           <a href="#contact" onClick={closeMenu}>Contact</a>
