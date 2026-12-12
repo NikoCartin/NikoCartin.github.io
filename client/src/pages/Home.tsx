@@ -418,7 +418,7 @@ export default function Home() {
   );
   useEffect(() => {
     const targetId = window.location.hash.slice(1);
-    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage"].includes(targetId)) return;
+    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage", "nosso-instagram-carousel"].includes(targetId)) return;
     let cancelled = false;
     void document.fonts.ready.then(() => {
       if (!cancelled) {
@@ -1491,6 +1491,51 @@ export default function Home() {
               </div>
               <div className="tag-list"><Tag>WooCommerce</Tag><Tag>WordPress</Tag><Tag>Python · pandas</Tag><Tag>Data validation</Tag><Tag>SEO</Tag><Tag>Design</Tag></div>
               <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/woocommerce-bulk-catalog-upload.md" target="_blank" rel="noreferrer">Read the catalog case study <ArrowUpRight size={15} /></a>
+            </div>
+          </article>
+          <article className="woocommerce-catalog-case instagram-carousel-case" id="nosso-instagram-carousel" aria-labelledby="nosso-instagram-title">
+            <div className="instagram-carousel-strip" role="group" aria-label="Five Instagram carousel slides, in swipe order">
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-instagram-carousel-1.webp" width="540" height="960" alt="Cover announcing the new Melissa collection at Nosso, with a model wearing red jelly mules and a swipe prompt." loading="lazy" decoding="async" />
+                  <figcaption>1 · Cover</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-instagram-carousel-2.webp" width="540" height="960" alt="Color slide with a model wearing a translucent blue jelly sandal and a row of color swatches." loading="lazy" decoding="async" />
+                  <figcaption>2 · Colors</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-instagram-carousel-3.webp" width="540" height="960" alt="Four model photos of different styles with short labels: gingham flip flop, clear mule, platform sandal and kitten-heel thong." loading="lazy" decoding="async" />
+                  <figcaption>3 · Styles</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-instagram-carousel-4.webp" width="540" height="960" alt="Mini Melissa slide with three photos of children wearing the kids line." loading="lazy" decoding="async" />
+                  <figcaption>4 · Mini line</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-instagram-carousel-5.webp" width="540" height="960" alt="Closing slide with a model photo, three buying benefits and the nossocr.com call to action." loading="lazy" decoding="async" />
+                  <figcaption>5 · Buy online</figcaption>
+                </figure>
+            </div>
+            <div className="woocommerce-catalog-copy">
+              <span className="project-eyebrow">NossoCR · Design · Social marketing · Copywriting</span>
+              <h3 id="nosso-instagram-title">Instagram carousel and launch caption for a new collection</h3>
+              <p>A five-slide 9:16 carousel and a Spanish caption that announce a new Melissa collection at Nosso and push customers toward buying online. Creative direction by Nícolas Cartín Reyes, with Claude assisting layout and copy.</p>
+              <div className="woocommerce-catalog-workstreams" aria-label="Design, copy and limits">
+                <div className="woocommerce-catalog-workstream">
+                  <span>01 · Design</span>
+                  <p>Built the slides in the Nosso look: cream background, Poppins, one rose accent and rounded photo frames. Used model photography to show products worn, kept content inside Instagram safe zones, and used a Nosso-only header because Melissa Costa Rica is a separate project.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>02 · Hook and call to action</span>
+                  <p>Wrote two Spanish caption variants in the brand's voseo tone. Hook example: "¿Cuál de estas va a ser tu próxima Melissa?" Call to action: "Comprá en nossocr.com (link en la bio)". Both end with a five-hashtag set, matching Instagram's per-post limit.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>03 · Scope and limits</span>
+                  <p>Artwork and caption are prepared. Live publication and performance are not confirmed, and no reach, engagement or sales impact is claimed. Each slide was reviewed as a 1080 × 1920 export, not inside the Instagram app on a device. No prices, stock or unverified claims appear in the copy.</p>
+                </div>
+              </div>
+              <div className="tag-list"><Tag>Instagram</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag></div>
+              <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/instagram-carousel-campaign.md" target="_blank" rel="noreferrer">Read the carousel case study <ArrowUpRight size={15} /></a>
             </div>
           </article>
         </div>

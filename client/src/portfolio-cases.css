@@ -236,3 +236,14 @@
 @media (max-width: 800px) {
   .nosso-secondary-showcase { grid-template-columns: minmax(0, 1fr); gap: 16px; }
 }
+
+/* Instagram carousel case: five-slide strip. */
+.instagram-carousel-case { grid-template-columns: minmax(0, 1fr); align-items: start; }
+.instagram-carousel-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.instagram-carousel-slide { margin: 0; min-width: 0; }
+.instagram-carousel-slide img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--case-line); border-radius: 10px; background: #f2eee6; }
+.instagram-carousel-slide figcaption { margin-top: 8px; color: var(--case-muted); font-family: var(--font-mono); font-size: .62rem; line-height: 1.4; }
+@media (max-width: 800px) {
+  .instagram-carousel-strip { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
+  .instagram-carousel-slide { flex: 0 0 62%; scroll-snap-align: start; }
+}
