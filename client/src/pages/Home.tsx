@@ -418,7 +418,7 @@ export default function Home() {
   );
   useEffect(() => {
     const targetId = window.location.hash.slice(1);
-    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage", "nosso-instagram-carousel"].includes(targetId)) return;
+    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage", "nosso-instagram-carousel", "nosso-site-visual-system"].includes(targetId)) return;
     let cancelled = false;
     void document.fonts.ready.then(() => {
       if (!cancelled) {
@@ -1536,6 +1536,62 @@ export default function Home() {
               </div>
               <div className="tag-list"><Tag>Instagram</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag></div>
               <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/instagram-carousel-campaign.md" target="_blank" rel="noreferrer">Read the carousel case study <ArrowUpRight size={15} /></a>
+            </div>
+          </article>
+          <article className="woocommerce-filter-case nosso-system-case" id="nosso-site-visual-system" aria-labelledby="nosso-system-title">
+            <div className="woocommerce-catalog-copy">
+              <span className="project-eyebrow">Latest Nosso work · Lead Developer · Visual design</span>
+              <h3 id="nosso-system-title">One visual system across the whole storefront.</h3>
+              <p>A dynamic product-page template for every product, a shared palette and type system across the header, footer, collections, cart, account and contact pages, and a homepage with clearer paths to buy. I led the direction and approved each step, with Claude assisting design, copy, code and verification.</p>
+              <div className="tag-list"><Tag>WordPress</Tag><Tag>WooCommerce</Tag><Tag>Elementor</Tag><Tag>PHP / CSS</Tag><Tag>Visual design</Tag><Tag>Buyer journey</Tag></div>
+              <div className="woocommerce-filter-links">
+                <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/site-visual-system-and-product-page.md" target="_blank" rel="noreferrer">Read the design &amp; development case <ArrowUpRight size={15} /></a>
+                <a className="text-link" href="https://nossocr.com/" target="_blank" rel="noreferrer">Explore the live storefront <ArrowUpRight size={15} /></a>
+              </div>
+            </div>
+            <dl className="woocommerce-catalog-workstreams woocommerce-filter-facts">
+              <div className="woocommerce-catalog-workstream">
+                <dt>Product template</dt>
+                <dd>Designed and approved as a mockup first, then built once as a dynamic template. A brown brand band adapts to products with zero, one or several extra photos, and its general copy uses only claims the store can verify.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Photo centering</dt>
+                <dd>All 244 Melissa catalog photos were measured. Nine across six products were off-center, so the template now measures each photo once and corrects it. Every slide of the six products was re-measured on the live page.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Buyer journey</dt>
+                <dd>A trust strip, category entry points, a family-story section, WhatsApp size help on every product page and an exchange block sourced from the distributor's public site. The exchange policy and story copy still await owner confirmation.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Verification and limits</dt>
+                <dd>Checked with screenshots at 1440 and 390 px. Checkout was not exercised and no orders were created. No conversion or revenue impact was measured, and implementation code stays in the private maintenance repository.</dd>
+              </div>
+            </dl>
+            <div className="nosso-secondary-showcase">
+              <div>
+                <span className="project-eyebrow">Product page</span>
+                <h4>A consistent, centered product page.</h4>
+                <p>Thumbnails, a rounded gallery, pill sizes and clear trust details. Price hidden in this snapshot.</p>
+              </div>
+              <figure>
+                <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the product page preview">
+                  <img src="./assets/nosso-pdp-top.webp" width="1200" height="833" alt="Nosso product page with a thumbnail column, a rounded main photo of a jelly mule centered in its frame, color swatches, round size options and a cream and chocolate palette." loading="lazy" decoding="async" />
+                </a>
+                <figcaption>Product page template, desktop, December 2026.</figcaption>
+              </figure>
+            </div>
+            <div className="nosso-secondary-showcase">
+              <div>
+                <span className="project-eyebrow">Homepage</span>
+                <h4>Clear ways into the catalog.</h4>
+                <p>Four category tiles lead to Melissa, Women, Men and Kids. Snapshot of one section, December 2026.</p>
+              </div>
+              <figure>
+                <a className="image-link" href="https://nossocr.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit NossoCR from the homepage category preview">
+                  <img src="./assets/nosso-home-categories.webp" width="1200" height="577" alt="Homepage section titled Elegí por dónde empezar with four rounded photo tiles for Melissa, Mujer, Hombre and Niños." loading="lazy" decoding="async" />
+                </a>
+                <figcaption>Homepage category entry points.</figcaption>
+              </figure>
             </div>
           </article>
         </div>
