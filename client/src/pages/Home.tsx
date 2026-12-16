@@ -1496,23 +1496,23 @@ export default function Home() {
           <article className="woocommerce-catalog-case instagram-carousel-case" id="nosso-instagram-carousel" aria-labelledby="nosso-instagram-title">
             <div className="instagram-carousel-strip" role="group" aria-label="Five Instagram carousel slides, in swipe order">
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-instagram-carousel-1.webp" width="540" height="960" alt="Cover announcing the new Melissa collection at Nosso, with a model wearing red jelly mules and a swipe prompt." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-instagram-carousel-1.webp?v=20261216" width="540" height="960" alt="Cover announcing the new Melissa collection at Nosso, with a model wearing red jelly mules and a swipe prompt." loading="lazy" decoding="async" />
                   <figcaption>1 · Cover</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-instagram-carousel-2.webp" width="540" height="960" alt="Color slide with a model wearing a translucent blue jelly sandal and a row of color swatches." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-instagram-carousel-2.webp?v=20261216" width="540" height="960" alt="Color slide with a model wearing a translucent blue jelly sandal and a row of color swatches." loading="lazy" decoding="async" />
                   <figcaption>2 · Colors</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-instagram-carousel-3.webp" width="540" height="960" alt="Four model photos of different styles, each labeled with its original Melissa model name." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-instagram-carousel-3.webp?v=20261216" width="540" height="960" alt="Four model photos of different styles, each labeled with its original Melissa model name." loading="lazy" decoding="async" />
                   <figcaption>3 · Styles</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-instagram-carousel-4.webp" width="540" height="960" alt="Mini Melissa slide with three photos of children wearing the kids line." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-instagram-carousel-4.webp?v=20261216" width="540" height="960" alt="Mini Melissa slide with three photos of children wearing the kids line." loading="lazy" decoding="async" />
                   <figcaption>4 · Mini line</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-instagram-carousel-5.webp" width="540" height="960" alt="Closing slide with a model photo, three buying benefits and the nossocr.com call to action." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-instagram-carousel-5.webp?v=20261216" width="540" height="960" alt="Closing slide with a model photo, three buying benefits and the nossocr.com call to action." loading="lazy" decoding="async" />
                   <figcaption>5 · Buy online</figcaption>
                 </figure>
             </div>
