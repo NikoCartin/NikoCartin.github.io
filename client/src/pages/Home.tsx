@@ -1504,7 +1504,7 @@ export default function Home() {
                   <figcaption>2 · Colors</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-instagram-carousel-3.webp" width="540" height="960" alt="Four model photos of different styles with short labels: gingham flip flop, clear mule, platform sandal and kitten-heel thong." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-instagram-carousel-3.webp" width="540" height="960" alt="Four model photos of different styles, each labeled with its original Melissa model name." loading="lazy" decoding="async" />
                   <figcaption>3 · Styles</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
