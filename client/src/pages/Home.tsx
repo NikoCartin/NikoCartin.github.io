@@ -1560,7 +1560,15 @@ export default function Home() {
               </div>
               <div className="woocommerce-catalog-workstream">
                 <dt>Buyer journey</dt>
-                <dd>A trust strip, category entry points, a family-story section, WhatsApp size help on every product page and an exchange block sourced from the distributor's public site. The exchange policy and story copy still await owner confirmation.</dd>
+                <dd>A trust strip, category entry points, a family-story section, WhatsApp size help on every product page and a 30-day exchange and returns block that links to a full policy page. The family-story copy still awaits owner confirmation.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Policy pages</dt>
+                <dd>Exchanges and returns, terms, FAQ and privacy pages built on a basic template, linked from a new footer help column and a checkout note. They are working drafts that await owner and legal review.</dd>
+              </div>
+              <div className="woocommerce-catalog-workstream">
+                <dt>Category and brand heroes</dt>
+                <dd>Every category and brand page now opens with its own hero: custom copy plus photos pulled automatically from in-stock products, with a safe fallback for any term without copy.</dd>
               </div>
               <div className="woocommerce-catalog-workstream">
                 <dt>Verification and limits</dt>
