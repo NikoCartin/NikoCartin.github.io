@@ -418,7 +418,7 @@ export default function Home() {
   );
   useEffect(() => {
     const targetId = window.location.hash.slice(1);
-    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage", "nosso-instagram-carousel", "nosso-site-visual-system"].includes(targetId)) return;
+    if (!["nosso-royal-plus-hero", "nosso-melissa-homepage", "nosso-instagram-carousel", "nosso-royal-story", "nosso-site-visual-system"].includes(targetId)) return;
     let cancelled = false;
     void document.fonts.ready.then(() => {
       if (!cancelled) {
@@ -1536,6 +1536,43 @@ export default function Home() {
               </div>
               <div className="tag-list"><Tag>Instagram</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag></div>
               <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/instagram-carousel-campaign.md" target="_blank" rel="noreferrer">Read the carousel case study <ArrowUpRight size={15} /></a>
+            </div>
+          </article>
+          <article className="woocommerce-catalog-case instagram-carousel-case" id="nosso-royal-story" aria-labelledby="nosso-royal-story-title">
+            <div className="instagram-carousel-strip instagram-story-strip" role="group" aria-label="Three of six Instagram Story screens, in viewing order">
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-royal-story-1.webp?v=20261218" width="540" height="960" alt="Story opening screen asking which style is yours, with three side views of the same loafer in brown, beige and black." loading="lazy" decoding="async" />
+                  <figcaption>1 · Hook</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-royal-story-2.webp?v=20261218" width="540" height="960" alt="Details screen on a dark brown background with three round product photos and a numbered list of four design details." loading="lazy" decoding="async" />
+                  <figcaption>5 · Details</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-royal-story-3.webp?v=20261218" width="540" height="960" alt="Closing screen with three color swatches, five size options and the nossocr.com call to action." loading="lazy" decoding="async" />
+                  <figcaption>6 · Closing</figcaption>
+                </figure>
+            </div>
+            <div className="woocommerce-catalog-copy">
+              <span className="project-eyebrow">NossoCR · Design · Social marketing · Copywriting</span>
+              <h3 id="nosso-royal-story-title">Instagram Stories that tell one product in three colors</h3>
+              <p>A six-screen 9:16 Story sequence for Melissa Royal Plus in brown, beige and black. Creative direction by Nícolas Cartín Reyes, with Claude assisting layout and Spanish copy. The sequence works as a short story: a hook that asks which style is yours, one screen per color, a details screen and a closing call to action.</p>
+              <div className="woocommerce-catalog-workstreams" aria-label="Design, copy and limits">
+                <div className="woocommerce-catalog-workstream">
+                  <span>01 · Design</span>
+                  <p>Same Nosso look as the carousel: cream, brown and terracotta, Poppins and rounded photo frames. After review, the brown-color screen was rebuilt because the shoes were cropped out of the model photo. It now shows the full outfit plus a close-up inset, so the product is always visible.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>02 · Copy and interaction</span>
+                  <p>Short Spanish headlines in the brand's voseo tone, one per color. A visible prompt sits above the space left free for an Instagram poll sticker, and the closing screen invites viewers to share the story. Copy follows the Melissa verbal guide: inviting verbs, no prices or promotion claims and no hashtags on the artwork.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>03 · Scope and limits</span>
+                  <p>Six screens were prepared and reviewed as 1080 × 1920 exports. They were not posted or tested inside the Instagram app, and no reach, engagement or sales impact is claimed. The three screens built on model photography are not reproduced here while the owner confirms the photo sources.</p>
+                </div>
+              </div>
+              <div className="tag-list"><Tag>Instagram Stories</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag></div>
+              <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/instagram-carousel-campaign.md#royal-plus-color-story-instagram-stories" target="_blank" rel="noreferrer">Read the Stories case study <ArrowUpRight size={15} /></a>
             </div>
           </article>
           <article className="woocommerce-filter-case nosso-system-case" id="nosso-site-visual-system" aria-labelledby="nosso-system-title">
