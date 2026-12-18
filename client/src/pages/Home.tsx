@@ -1539,17 +1539,29 @@ export default function Home() {
             </div>
           </article>
           <article className="woocommerce-catalog-case instagram-carousel-case" id="nosso-royal-story" aria-labelledby="nosso-royal-story-title">
-            <div className="instagram-carousel-strip instagram-story-strip" role="group" aria-label="Three of six Instagram Story screens, in viewing order">
+            <div className="instagram-carousel-strip instagram-story-strip" role="group" aria-label="Six Instagram Story screens, in viewing order">
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-royal-story-1.webp?v=20261218" width="540" height="960" alt="Story opening screen asking which style is yours, with three side views of the same loafer in brown, beige and black." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-royal-story-1.webp?v=20261218b" width="540" height="960" alt="Story opening screen asking which style is yours, with three side views of the same loafer in brown, beige and black." loading="lazy" decoding="async" />
                   <figcaption>1 · Hook</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-royal-story-2.webp?v=20261218" width="540" height="960" alt="Details screen on a dark brown background with three round product photos and a numbered list of four design details." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-royal-story-2.webp?v=20261218b" width="540" height="960" alt="Brown color screen with a full-outfit model photo and a close-up inset of the shoes." loading="lazy" decoding="async" />
+                  <figcaption>2 · Brown</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-royal-story-3.webp?v=20261218b" width="540" height="960" alt="Beige color screen with a model photo of the shoes and a second inset." loading="lazy" decoding="async" />
+                  <figcaption>3 · Beige</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-royal-story-4.webp?v=20261218b" width="540" height="960" alt="Black color screen with a seated model in a zebra-print outfit and a close-up inset." loading="lazy" decoding="async" />
+                  <figcaption>4 · Black</figcaption>
+                </figure>
+                <figure className="instagram-carousel-slide">
+                  <img src="./assets/nosso-royal-story-5.webp?v=20261218b" width="540" height="960" alt="Details screen on a dark brown background with three round product photos and a numbered list of four design details." loading="lazy" decoding="async" />
                   <figcaption>5 · Details</figcaption>
                 </figure>
                 <figure className="instagram-carousel-slide">
-                  <img src="./assets/nosso-royal-story-3.webp?v=20261218" width="540" height="960" alt="Closing screen with three color swatches, five size options and the nossocr.com call to action." loading="lazy" decoding="async" />
+                  <img src="./assets/nosso-royal-story-6.webp?v=20261218b" width="540" height="960" alt="Closing screen with three color swatches, five size options and the nossocr.com call to action." loading="lazy" decoding="async" />
                   <figcaption>6 · Closing</figcaption>
                 </figure>
             </div>
@@ -1568,7 +1580,7 @@ export default function Home() {
                 </div>
                 <div className="woocommerce-catalog-workstream">
                   <span>03 · Scope and limits</span>
-                  <p>Six screens were prepared and reviewed as 1080 × 1920 exports. They were not posted or tested inside the Instagram app, and no reach, engagement or sales impact is claimed. The three screens built on model photography are not reproduced here while the owner confirms the photo sources.</p>
+                  <p>Six screens were prepared and reviewed as 1080 × 1920 exports. They were not posted or tested inside the Instagram app, and no reach, engagement or sales impact is claimed. Product and model photography belongs to its respective owners and is shown for portfolio purposes only.</p>
                 </div>
               </div>
               <div className="tag-list"><Tag>Instagram Stories</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag></div>

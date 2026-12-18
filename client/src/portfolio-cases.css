@@ -243,9 +243,8 @@
 .instagram-carousel-slide { margin: 0; min-width: 0; }
 .instagram-carousel-slide img { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; object-fit: cover; border: 1px solid var(--case-line); border-radius: 10px; background: #f2eee6; }
 .instagram-carousel-slide figcaption { margin-top: 8px; color: var(--case-muted); font-family: var(--font-mono); font-size: .62rem; line-height: 1.4; }
-.instagram-story-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 62%; }
+.instagram-story-strip { grid-template-columns: repeat(6, minmax(0, 1fr)); }
 @media (max-width: 800px) {
   .instagram-carousel-strip { display: flex; gap: 12px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x mandatory; }
   .instagram-carousel-slide { flex: 0 0 62%; scroll-snap-align: start; }
-  .instagram-story-strip { max-width: none; }
 }
