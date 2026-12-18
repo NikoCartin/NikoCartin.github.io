@@ -1566,24 +1566,36 @@ export default function Home() {
                 </figure>
             </div>
             <div className="woocommerce-catalog-copy">
-              <span className="project-eyebrow">NossoCR · Design · Social marketing · Copywriting</span>
-              <h3 id="nosso-royal-story-title">Instagram Stories that tell one product in three colors</h3>
-              <p>A six-screen 9:16 Story sequence for Melissa Royal Plus in brown, beige and black. Creative direction by Nícolas Cartín Reyes, with Claude assisting layout and Spanish copy. The sequence works as a short story: a hook that asks which style is yours, one screen per color, a details screen and a closing call to action.</p>
-              <div className="woocommerce-catalog-workstreams" aria-label="Design, copy and limits">
+              <span className="project-eyebrow">NossoCR · Lead Developer · Design · Social marketing · Copywriting</span>
+              <h3 id="nosso-royal-story-title">Six Stories, one shoe, three colors.</h3>
+              <p>A six-screen 9:16 Instagram Story that presents one Melissa model by letting people choose a color. I led the direction, supplied and approved the photography and reviewed every screen, with Claude assisting layout, Spanish copy and export.</p>
+              <div className="woocommerce-catalog-workstreams" aria-label="Concept, build, decisions and limits">
                 <div className="woocommerce-catalog-workstream">
-                  <span>01 · Design</span>
-                  <p>Same Nosso look as the carousel: cream, brown and terracotta, Poppins and rounded photo frames. After review, the brown-color screen was rebuilt because the shoes were cropped out of the model photo. It now shows the full outfit plus a close-up inset, so the product is always visible.</p>
+                  <span>01 · Concept</span>
+                  <p>One product in three colors only works as a story if it has an arc. I chose a hook that asks a question, one screen per color, a details screen and a closing call to action. The hook leaves room for an Instagram poll sticker, so viewers vote before they see the rest.</p>
                 </div>
                 <div className="woocommerce-catalog-workstream">
-                  <span>02 · Copy and interaction</span>
-                  <p>Short Spanish headlines in the brand's voseo tone, one per color. A visible prompt sits above the space left free for an Instagram poll sticker, and the closing screen invites viewers to share the story. Copy follows the Melissa verbal guide: inviting verbs, no prices or promotion claims and no hashtags on the artwork.</p>
+                  <span>02 · How the slides were built</span>
+                  <p>Each screen is a 1080 × 1920 HTML and CSS layout in the Nosso palette of cream, brown and terracotta, set in Poppins and exported to PNG with Playwright. For the hook, the three side views were cropped to the measured outline of each shoe, so every color sits at the same size and position.</p>
                 </div>
                 <div className="woocommerce-catalog-workstream">
-                  <span>03 · Scope and limits</span>
-                  <p>Six screens were prepared and reviewed as 1080 × 1920 exports. They were not posted or tested inside the Instagram app, and no reach, engagement or sales impact is claimed. Product and model photography belongs to its respective owners and is shown for portfolio purposes only.</p>
+                  <span>03 · Photography decisions</span>
+                  <p>I supplied the beige and black photos, and we checked each one against the product before using it. A loafer without fringe was a different model and was left out, and a 447 px group photo was too small for a full screen. A full-outfit photo plus a close-up inset now repeats on the brown, beige and black screens, so the shoe is always visible.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>04 · Copy</span>
+                  <p>Short Spanish headlines in the brand voseo tone, written to the Melissa verbal guide: inviting verbs instead of sales prompts, and the product name kept to the small eyebrow lines instead of repeating it in every headline. No prices, promotions or unconfirmed claims, and no hashtags on the artwork. The closing line invites viewers to share the story.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>05 · Review and revisions</span>
+                  <p>My first review found that the brown screen cropped the shoes out of the model photo, so it was rebuilt. Two headlines overlapped their photos and were shortened to fit, and I asked for a visible vote prompt on the hook. Each fix was re-rendered and checked before the next step.</p>
+                </div>
+                <div className="woocommerce-catalog-workstream">
+                  <span>06 · Verification and limits</span>
+                  <p>Every screen was reviewed as a 1080 × 1920 export and this section was checked at desktop and phone widths. The sequence was not posted or tested inside the Instagram app, and no reach, engagement or sales impact is claimed. Photography belongs to its owners and is shown for portfolio purposes only.</p>
                 </div>
               </div>
-              <div className="tag-list"><Tag>Instagram Stories</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag></div>
+              <div className="tag-list"><Tag>Instagram Stories</Tag><Tag>Visual design</Tag><Tag>Copywriting</Tag><Tag>Social marketing</Tag><Tag>HTML / CSS</Tag><Tag>Playwright</Tag></div>
               <a className="text-link" href="https://github.com/NikoCartin/nossocr-wordpress/blob/main/case-studies/instagram-carousel-campaign.md#royal-plus-color-story-instagram-stories" target="_blank" rel="noreferrer">Read the Stories case study <ArrowUpRight size={15} /></a>
             </div>
           </article>
