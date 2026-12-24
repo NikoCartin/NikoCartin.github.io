@@ -1048,6 +1048,15 @@ export default function Home() {
             </div>
             <a className="featured-app-link" href="https://echelonfit.com/pages/partners" target="_blank" rel="noreferrer">See live experience <ArrowUpRight size={17} /></a>
           </div>
+          <div className="featured-app" id="freight-quote-app">
+            <div className="featured-app-mark"><Workflow size={23} /></div>
+            <div className="featured-app-copy">
+              <span>Custom app creation</span>
+              <h3>Echelon Freight Quote</h3>
+              <p>A full-stack quoting tool for sales teams. It searches Shopify products by SKU, plans shipments across two warehouses, chooses parcel or LTL by weight, compares live ShipDuo carrier rates and creates draft orders, with a confirmation-gated booking flow. Internal tool with a private repository.</p>
+              <div className="tag-list"><Tag>Python</Tag><Tag>FastAPI</Tag><Tag>Admin GraphQL</Tag><Tag>ShipDuo API</Tag><Tag>Responsive UI</Tag></div>
+            </div>
+          </div>
           <div className="featured-app">
             <div className="featured-app-mark"><Layers3 size={23} /></div>
             <div className="featured-app-copy">
