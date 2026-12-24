@@ -1053,9 +1053,10 @@ export default function Home() {
             <div className="featured-app-copy">
               <span>Custom app creation</span>
               <h3>Echelon Freight Quote</h3>
-              <p>A full-stack quoting tool for sales teams. It searches Shopify products by SKU, plans shipments across two warehouses, chooses parcel or LTL by weight, compares live ShipDuo carrier rates and creates draft orders, with a confirmation-gated booking flow. Internal tool with a private repository.</p>
+              <p>A full-stack quoting tool for sales teams. It searches Shopify products by SKU, plans shipments across two warehouses, chooses parcel or LTL by weight, compares live ShipDuo carrier rates and creates draft orders, with a confirmation-gated booking flow. The public repository is a sanitized, store-neutral starter version.</p>
               <div className="tag-list"><Tag>Python</Tag><Tag>FastAPI</Tag><Tag>Admin GraphQL</Tag><Tag>ShipDuo API</Tag><Tag>Responsive UI</Tag></div>
             </div>
+            <a className="featured-app-link" href="https://github.com/NikoCartin/shopify-shipduo-freight-quote" target="_blank" rel="noreferrer">View public repository <ArrowUpRight size={17} /></a>
           </div>
           <div className="featured-app">
             <div className="featured-app-mark"><Layers3 size={23} /></div>
